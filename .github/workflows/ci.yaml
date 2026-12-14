@@ -51,7 +51,7 @@ jobs:
           mkdir -p "$taps"
           rm -rf "$taps/homebrew-tap"
           ln -s "$GITHUB_WORKSPACE" "$taps/homebrew-tap"
-          if brew commands --quiet | grep -qx trust; then brew trust heliopsy/tap; fi
+          if brew trust --help >/dev/null 2>&1; then brew trust heliopsy/tap; fi
       - name: Style
         run: brew style heliopsy/tap
       - name: Audit
