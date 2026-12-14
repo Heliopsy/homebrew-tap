@@ -24,7 +24,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-24.04, ubuntu-24.04-arm, macos-15, macos-15-intel]
+        # No macos-15-intel: Homebrew stopped supporting Intel macOS in September 2026
+        # and builds everything from source there, past the job time limit.
+        os: [ubuntu-24.04, ubuntu-24.04-arm, macos-15]
     env:
       HOMEBREW_NO_AUTO_UPDATE: "1"
       HOMEBREW_NO_ENV_HINTS: "1"
