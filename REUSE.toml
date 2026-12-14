@@ -1,0 +1,13 @@
+version = 1
+SPDX-PackageName = "homebrew-tap"
+SPDX-PackageSupplier = "Heliopsy"
+SPDX-PackageDownloadLocation = "https://github.com/Heliopsy/homebrew-tap"
+
+# The formulas and the files around them are BSD-2-Clause, as Homebrew's own
+# are. The programs they install are not: scrim is AGPL-3.0-only and tix is
+# AGPL-3.0-or-later, as each formula's `license` field says.
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Heliopsy"
+SPDX-License-Identifier = "BSD-2-Clause"

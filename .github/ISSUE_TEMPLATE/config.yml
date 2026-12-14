@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Bug in scrim
+    url: https://github.com/Heliopsy/scrim/issues
+    about: Problems with scrim itself go to the scrim repository. Issues here are for the formula only.
+  - name: Bug in tix
+    url: https://github.com/Heliopsy/tix/issues
+    about: Problems with tix itself go to the tix repository. Issues here are for the formula only.
+  - name: Security vulnerability
+    url: https://github.com/Heliopsy/homebrew-tap/security/advisories/new
+    about: Report security issues privately, never as a public issue. See SECURITY.md.
